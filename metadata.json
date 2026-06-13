@@ -1,0 +1,6 @@
+{
+  "name": "FennecType",
+  "description": "A calm, focused, and intellectual typing speed test application with a premium desert minimalist aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
